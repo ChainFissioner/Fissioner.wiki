@@ -8,7 +8,7 @@ Actually it is obvious that, to count coins deposit in an address is far easier 
 Of course we were not struggling on such problems ever because we need to save the computing power from meaningless mining and make it pivot to do real job like data analysis or real-time graphics. 
 
 When we started to launch the open-source project named as Fissioner, a DPoW blockchain, we found another dPoW consensus research "Delayed Proof of Work". In the Whitepaper, the chain created by 64 notary nodes will attach itself to any blockchain and work for it in an eco-friendly and secure way, like a guardian, which sounds plausible. We suppose the dependency of the DPoW chain produced a name like "Delayed PoW" instead of "Delegated PoW". Still, the dPoW consensus itself is independent. 
-We agree that DPoW is both highly secure and efficient. But still there are questions like playing a "Delaying" role or taking a redundancy system all seems like DPoW consensus is kind of meaningless: even if the 64 nodes do all the job, the other nodes keep mining, too. 
+We agree that DPoW is both highly secure and efficient. But still there are questions like playing a "Delaying" role or taking a recommended place all seems like DPoW consensus is with flaws: even if the 64 nodes do all the job, the other nodes keep mining, too. 
 
 Fissioner's story is different. As we mentioned above, 
 1) The computational power will be connected to provide for no-mining jobs while delegated nodes are mining;
