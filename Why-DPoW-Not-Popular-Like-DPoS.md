@@ -1,6 +1,6 @@
 3/5,2018
 
-### How to Define DPoW 
+### How to Define DPoW Consensus
 
 When we created a public blockchain applying DPoW(short for Delegated Proof-of-Work) as cryptocurrency consensus in December 2017, we were a little wondering why for such a long time DPoW did not emerge from the "Classic" Bitcoin hardware network instead of DPoS to be a mainstream of consensus mechanism. 
 Actually it is obvious that, to count coins deposit in an address is far easier than to find out the actual computational power of a hardware. It is difficult and maybe meaningless to rebuild PoW consensus if there is no electricity being saved, not to mention the saved energy should be going where.
