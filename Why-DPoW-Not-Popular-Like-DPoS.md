@@ -3,6 +3,7 @@
 ### How to Define DPoW Consensus
 
 When we created a public blockchain applying DPoW(short for Delegated Proof-of-Work) as cryptocurrency consensus in December 2017, we were a little wondering why for such a long time DPoW did not emerge from the "Classic" Bitcoin hardware network instead of DPoS to be a mainstream of consensus mechanism. 
+
 Actually it is obvious that, to count coins deposit in an address is far easier than to find out the actual computational power of a hardware. It is difficult and maybe meaningless to rebuild PoW consensus if there is no electricity being saved, not to mention the saved energy should be going where.
 Of course we were not struggling on such problems ever because we need to save the computing power from meaningless mining and make it pivot to do real job like data analysis or real-time graphics. 
 
@@ -11,10 +12,10 @@ We agree that DPoW is both highly secure and efficient. But still there are ques
 
 Fissioner's story is different. As we mentioned above, 
 1) The computational power will be connected to provide for no-mining jobs while delegated nodes are mining;
-2) The highly performance delegated nodes are elected but can be challenged by any node. Nodes settle their classes and rewards by P2P challenges not mining.
+2) The powerful delegated nodes are elected and can be challenged by any node. Nodes settle their classes and rewards accordingly by P2P challenges not mining.
 
-Such a integrated DPoW consensus chain looks more like a rival to DPoS, in our opinion.
+Such an integrated DPoW consensus chain looks more like a rival to DPoS, in our opinion.
 Fissioner Blockchain is an integrated system designed with scalability, a real decentralized computing platform with high performance by DPoW mechanism. We will see next.
 
-We are not English speaker, write hard.
+We are not English speakers, write hard.
 
