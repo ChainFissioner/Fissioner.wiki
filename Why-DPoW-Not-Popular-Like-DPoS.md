@@ -1,4 +1,4 @@
-_by SlippyAmy_ _  5/3,2018_
+_by SlippyAmy   5/3,2018_
 
 ### & How to Define DPoW Consensus
 
